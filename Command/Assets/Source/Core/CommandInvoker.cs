@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class CommandInvoker
 {
-    [SerializeField] private const int MaxHistorySize = 10; 
+    private const int MaxHistorySize = 10; 
 
     private readonly List<ICommand> _history = new List<ICommand>();
     private readonly Queue<DeferredCommand> _spawnQueue = new Queue<DeferredCommand>();
