@@ -1,6 +1,6 @@
-using Core;
 using Signals;
 using States;
+using Zenject;
 
 namespace UI.MainMenu
 {
@@ -9,6 +9,7 @@ namespace UI.MainMenu
         private readonly MainMenuView _view;
         private readonly SignalBus _signalBus;
 
+        [Inject]
         public MainMenuController(MainMenuView view, SignalBus signalBus)
         {
             _view = view;
@@ -29,7 +30,7 @@ namespace UI.MainMenu
 
         private void OnOpenClicked()
         {
-            _signalBus.Fire(new OpenPanelSignal());
+            _signalBus.Fire<OpenPanelSignal>();
         }
     }
 }
