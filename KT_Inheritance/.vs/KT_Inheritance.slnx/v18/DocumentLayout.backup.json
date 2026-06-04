@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\inheritance\\tetragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:inheritance\\tetragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\inheritance\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:inheritance\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\inheritance\\rhombus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:inheritance\\rhombus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\inheritance\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:inheritance\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\inheritance\\quadrilateral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:inheritance\\quadrilateral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\inheritance\\parallelogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:inheritance\\parallelogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\inheritance\\convexquadrilateral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:inheritance\\convexquadrilateral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\interfaces\\rectanglei.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:interfaces\\rectanglei.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\interfaces\\squarei.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:interfaces\\squarei.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\interfaces\\quadrilaterali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:interfaces\\quadrilaterali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\interfaces\\convexquadrilaterali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:interfaces\\convexquadrilaterali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\interfaces\\parallelogrami.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:interfaces\\parallelogrami.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\interfaces\\rhombusi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:interfaces\\rhombusi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|d:\\_development\\visual studio projects\\unity\\kt_inheritance\\interfaces\\itetragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D14924-029E-D98E-1CF6-88112ACFC381}|KT_Inheritance.csproj|solutionrelative:interfaces\\itetragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tetragon.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Tetragon.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Tetragon.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Tetragon.cs",
+              "RelativeToolTip": "Inheritance\\Tetragon.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:44:03.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Square.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Square.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Square.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Square.cs",
+              "RelativeToolTip": "Inheritance\\Square.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:55:28.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rhombus.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Rhombus.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Rhombus.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Rhombus.cs",
+              "RelativeToolTip": "Inheritance\\Rhombus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:55:22.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Rectangle.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Rectangle.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Rectangle.cs",
+              "RelativeToolTip": "Inheritance\\Rectangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:55:20.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Quadrilateral.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Quadrilateral.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Quadrilateral.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Quadrilateral.cs",
+              "RelativeToolTip": "Inheritance\\Quadrilateral.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:55:17.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Parallelogram.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Parallelogram.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Parallelogram.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\Parallelogram.cs",
+              "RelativeToolTip": "Inheritance\\Parallelogram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:55:16.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConvexQuadrilateral.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\ConvexQuadrilateral.cs",
+              "RelativeDocumentMoniker": "Inheritance\\ConvexQuadrilateral.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Inheritance\\ConvexQuadrilateral.cs",
+              "RelativeToolTip": "Inheritance\\ConvexQuadrilateral.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:55:13.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuadrilateralI.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\QuadrilateralI.cs",
+              "RelativeDocumentMoniker": "Interfaces\\QuadrilateralI.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\QuadrilateralI.cs",
+              "RelativeToolTip": "Interfaces\\QuadrilateralI.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:41:22.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConvexQuadrilateralI.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\ConvexQuadrilateralI.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ConvexQuadrilateralI.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\ConvexQuadrilateralI.cs",
+              "RelativeToolTip": "Interfaces\\ConvexQuadrilateralI.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:41:19.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ParallelogramI.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\ParallelogramI.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ParallelogramI.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\ParallelogramI.cs",
+              "RelativeToolTip": "Interfaces\\ParallelogramI.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:41:21.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RectangleI.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\RectangleI.cs",
+              "RelativeDocumentMoniker": "Interfaces\\RectangleI.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\RectangleI.cs",
+              "RelativeToolTip": "Interfaces\\RectangleI.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:41:22.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RhombusI.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\RhombusI.cs",
+              "RelativeDocumentMoniker": "Interfaces\\RhombusI.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\RhombusI.cs",
+              "RelativeToolTip": "Interfaces\\RhombusI.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:41:23.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SquareI.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\SquareI.cs",
+              "RelativeDocumentMoniker": "Interfaces\\SquareI.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\SquareI.cs",
+              "RelativeToolTip": "Interfaces\\SquareI.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:41:23.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITetragon.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\ITetragon.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITetragon.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Interfaces\\ITetragon.cs",
+              "RelativeToolTip": "Interfaces\\ITetragon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T14:48:37.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\_DEVELOPMENT\\Visual Studio Projects\\Unity\\KT_Inheritance\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T14:18:32.795Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
