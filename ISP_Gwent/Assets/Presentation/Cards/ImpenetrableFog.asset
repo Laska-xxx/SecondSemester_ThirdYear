@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7676a15df4cadde469ff063867d652f7, type: 3}
+  m_Name: ImpenetrableFog
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  <CardName>k__BackingField: "\u041C\u0433\u043B\u0430"
+  <Icon>k__BackingField: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  <Description>k__BackingField: "\u041A\u0430\u0440\u0442\u0430 \u041C\u0433\u043B\u0430"
+  <RowType>k__BackingField: 0
+  <SpecialAbilityType>k__BackingField: 0
+  <IsRare>k__BackingField: 0
+  <IsLeader>k__BackingField: 0
+  <IsWeather>k__BackingField: 1
+  <UltimateName>k__BackingField: 
+  <WeatherEffectName>k__BackingField: "\u042D\u0444\u0444\u0435\u043A\u0442 \u041C\u0433\u043B\u044B"
+  <PowerPoints>k__BackingField: 0
